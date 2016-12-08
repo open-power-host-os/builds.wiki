@@ -1,14 +1,13 @@
 # Table of contents
 
-* [Table of contents](#table-of-contents)
-  * [Introduction](#introduction)
-    * [Considerations](#considerations)
-	* [Repositories](#repositories)
-	* [Releases](#releases)
-	* [Help](#help)
-	* [Bugs and Issues](#bugs-and-issues)
-  * [Building](#building)
-    * [Building a custom HostOS kernel](#building-a-custom-hostos-kernel)
+* [Introduction](#introduction)
+  * [Considerations](#considerations)
+  * [Repositories](#repositories)
+  * [Releases](#releases)
+  * [Help](#help)
+  * [Bugs and Issues](#bugs-and-issues)
+* [Building](#building)
+  * [Building a custom HostOS kernel](#building-a-custom-hostos-kernel)
 
 # Introduction
 
